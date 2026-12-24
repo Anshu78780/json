@@ -1,3 +1,11 @@
 {
-  "status" : "false"
+  "instagram": true,
+  "facebook": true,
+  "tiktok": true,
+  "pinterest": true,
+  "reddit": true,
+  "threads": true,
+  "dailymotion": true,
+  "spotify": true,
+  "twitter": true
 }
